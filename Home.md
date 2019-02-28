@@ -1,4 +1,5 @@
 Welcome to the helloworld wiki!
+```javascript
 package issue2;
 
 import java.util.Random;
@@ -69,3 +70,4 @@ public class Summing implements Runnable {
        // System.out.print("final result: " + sum2.a);
     }
 }
+```
